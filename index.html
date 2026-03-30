@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CSS Components Showcase — Rahul Karnavathula</title>
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-logo">&#60;RK /&#62;</div>
+    <ul class="nav-links">
+      <li><a href="#cards">Cards</a></li>
+      <li><a href="#glass">Glass</a></li>
+      <li><a href="#grid">Grid</a></li>
+      <li><a href="#forms">Forms</a></li>
+      <li><a href="#loaders">Loaders</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+    </ul>
+    <label class="hamburger" for="nav-toggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </label>
+    <input type="checkbox" id="nav-toggle" hidden />
+  </nav>
+
+  <header class="hero">
+    <div class="hero-content">
+      <h1 class="hero-title">CSS Components</h1>
+      <p class="hero-sub">Pure HTML5 &amp; CSS3 — no frameworks, no JavaScript</p>
+      <a href="#cards" class="hero-btn">Explore Components</a>
+    </div>
+  </header>
+
+  <!-- ANIMATED CARDS -->
+  <section id="cards" class="section">
+    <h2 class="section-title">Animated Cards</h2>
+    <div class="cards-grid">
+      <article class="card card--primary">
+        <div class="card-icon">&#127775;</div>
+        <h3>React Development</h3>
+        <p>Building scalable component-driven UIs with React 18 and TypeScript.</p>
+        <a href="#" class="card-link">Learn more &#8594;</a>
+      </article>
+      <article class="card card--secondary">
+        <div class="card-icon">&#128241;</div>
+        <h3>React Native</h3>
+        <p>Cross-platform iOS &amp; Android apps with a single TypeScript codebase.</p>
+        <a href="#" class="card-link">Learn more &#8594;</a>
+      </article>
+      <article class="card card--accent">
+        <div class="card-icon">&#9889;</div>
+        <h3>Performance</h3>
+        <p>Code splitting, lazy loading, memoization — blazing fast UIs.</p>
+        <a href="#" class="card-link">Learn more &#8594;</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- GLASSMORPHISM -->
+  <section id="glass" class="section section--dark">
+    <h2 class="section-title section-title--light">Glassmorphism UI</h2>
+    <div class="glass-grid">
+      <div class="glass-card">
+        <h3>Profile</h3>
+        <div class="glass-avatar">RK</div>
+        <p>Rahul Karnavathula</p>
+        <span class="glass-badge">Senior Engineer</span>
+      </div>
+      <div class="glass-card">
+        <h3>Stats</h3>
+        <div class="glass-stat"><span class="glass-num">9+</span><span>Years Exp.</span></div>
+        <div class="glass-stat"><span class="glass-num">50+</span><span>Projects</span></div>
+        <div class="glass-stat"><span class="glass-num">5</span><span>Companies</span></div>
+      </div>
+      <div class="glass-card">
+        <h3>Skills</h3>
+        <div class="glass-tags">
+          <span>React</span><span>TypeScript</span><span>Redux</span>
+          <span>React Native</span><span>Firebase</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CSS GRID DASHBOARD -->
+  <section id="grid" class="section">
+    <h2 class="section-title">CSS Grid Dashboard</h2>
+    <div class="dashboard">
+      <div class="dash-metric"><span class="dash-label">Revenue</span><span class="dash-value">&#8377;4.2L</span><span class="dash-delta dash-delta--up">&#8593; 12%</span></div>
+      <div class="dash-metric"><span class="dash-label">Users</span><span class="dash-value">8,420</span><span class="dash-delta dash-delta--up">&#8593; 5%</span></div>
+      <div class="dash-metric"><span class="dash-label">Invoices</span><span class="dash-value">1,340</span><span class="dash-delta dash-delta--down">&#8595; 2%</span></div>
+      <div class="dash-metric"><span class="dash-label">Discrepancies</span><span class="dash-value">23</span><span class="dash-delta dash-delta--down">&#8595; 8%</span></div>
+      <div class="dash-chart">
+        <h3>Monthly Activity</h3>
+        <div class="bar-chart">
+          <div class="bar" style="--h:60%"><span>Jan</span></div>
+          <div class="bar" style="--h:75%"><span>Feb</span></div>
+          <div class="bar" style="--h:55%"><span>Mar</span></div>
+          <div class="bar" style="--h:90%"><span>Apr</span></div>
+          <div class="bar" style="--h:70%"><span>May</span></div>
+          <div class="bar" style="--h:85%"><span>Jun</span></div>
+        </div>
+      </div>
+      <div class="dash-activity">
+        <h3>Recent Activity</h3>
+        <ul class="activity-list">
+          <li class="activity-item activity-item--success">Invoice #1042 approved</li>
+          <li class="activity-item activity-item--warning">Budget alert: Food 85%</li>
+          <li class="activity-item activity-item--info">New vendor onboarded</li>
+          <li class="activity-item activity-item--danger">Invoice #1039 discrepancy</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORM COMPONENTS -->
+  <section id="forms" class="section section--muted">
+    <h2 class="section-title">Form Components</h2>
+    <div class="form-showcase">
+      <form class="demo-form" onsubmit="return false">
+        <div class="form-group">
+          <input type="text" id="fname" placeholder=" " />
+          <label for="fname">Full Name</label>
+        </div>
+        <div class="form-group">
+          <input type="email" id="femail" placeholder=" " />
+          <label for="femail">Email Address</label>
+        </div>
+        <div class="form-group">
+          <select id="fcat">
+            <option value="" disabled selected></option>
+            <option>React Developer</option>
+            <option>React Native Developer</option>
+            <option>Full Stack Engineer</option>
+          </select>
+          <label for="fcat">Role</label>
+        </div>
+        <div class="checkbox-group">
+          <label class="custom-checkbox">
+            <input type="checkbox" />
+            <span class="checkmark"></span>
+            Available for opportunities
+          </label>
+        </div>
+        <button type="submit" class="form-btn">Submit</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- LOADERS -->
+  <section id="loaders" class="section">
+    <h2 class="section-title">CSS Loaders</h2>
+    <div class="loaders-grid">
+      <div class="loader-item"><div class="spinner"></div><p>Spinner</p></div>
+      <div class="loader-item"><div class="pulse"></div><p>Pulse</p></div>
+      <div class="loader-item"><div class="dots"><span></span><span></span><span></span></div><p>Dots</p></div>
+      <div class="loader-item"><div class="bar-loader"><span></span><span></span><span></span><span></span></div><p>Bars</p></div>
+    </div>
+  </section>
+
+  <!-- PRICING TABLE -->
+  <section id="pricing" class="section section--muted">
+    <h2 class="section-title">Pricing Table</h2>
+    <div class="pricing-grid">
+      <div class="pricing-card">
+        <h3>Starter</h3>
+        <div class="price"><sup>&#8377;</sup>999<sub>/mo</sub></div>
+        <ul><li>&#10003; 5 Projects</li><li>&#10003; Basic Analytics</li><li>&#10003; Email Support</li><li class="disabled">&#10007; Custom Domain</li></ul>
+        <a href="#" class="pricing-btn">Get Started</a>
+      </div>
+      <div class="pricing-card pricing-card--featured">
+        <span class="badge">Popular</span>
+        <h3>Pro</h3>
+        <div class="price"><sup>&#8377;</sup>2,999<sub>/mo</sub></div>
+        <ul><li>&#10003; Unlimited Projects</li><li>&#10003; Advanced Analytics</li><li>&#10003; Priority Support</li><li>&#10003; Custom Domain</li></ul>
+        <a href="#" class="pricing-btn pricing-btn--light">Get Started</a>
+      </div>
+      <div class="pricing-card">
+        <h3>Enterprise</h3>
+        <div class="price"><sup>&#8377;</sup>9,999<sub>/mo</sub></div>
+        <ul><li>&#10003; Everything in Pro</li><li>&#10003; SLA Guarantee</li><li>&#10003; Dedicated Manager</li><li>&#10003; On-premise Option</li></ul>
+        <a href="#" class="pricing-btn">Contact Us</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>Built with pure HTML5 &amp; CSS3 &mdash; <a href="https://github.com/rahulkannavathula" target="_blank" rel="noopener">Rahul Karnavathula</a></p>
+  </footer>
+</body>
+</html>
